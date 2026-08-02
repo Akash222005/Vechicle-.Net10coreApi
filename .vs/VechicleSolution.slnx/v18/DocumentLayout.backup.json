@@ -1,12 +1,37 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Vechicle Project\\Vechicle Solution\\VechicleSolution\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFDB55E9-F3B5-615E-7224-760C10569196}|Vechicle_API\\Vechicle_API.csproj|d:\\vechicle project\\vechicle solution\\vechiclesolution\\vechicle_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFDB55E9-F3B5-615E-7224-760C10569196}|Vechicle_API\\Vechicle_API.csproj|solutionrelative:vechicle_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Vechicle Project\\Vechicle Solution\\VechicleSolution\\Vechicle_API\\Program.cs",
+              "RelativeDocumentMoniker": "Vechicle_API\\Program.cs",
+              "ToolTip": "D:\\Vechicle Project\\Vechicle Solution\\VechicleSolution\\Vechicle_API\\Program.cs",
+              "RelativeToolTip": "Vechicle_API\\Program.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-02T04:55:20.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

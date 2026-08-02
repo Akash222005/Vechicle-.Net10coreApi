@@ -4,9 +4,9 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Vechicle_API.Entities;
 
-[Table("VechicleMaster")]
+[Table("VehicleMaster")]
 
-public class Vechicle
+public class Vehicle
 {
     [Key]
     public int VehicleId { get; set; }

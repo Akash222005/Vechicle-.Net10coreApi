@@ -9,6 +9,7 @@ D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\ne
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\AutoMapper.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Azure.Core.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Azure.Identity.dll
+D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Castle.Core.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Humanizer.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
@@ -40,6 +41,7 @@ D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\ne
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Moq.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Newtonsoft.Json.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Annotations.dll
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
@@ -147,6 +149,7 @@ D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\ne
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\net10.0\Vechicle_API.csproj.CoreCompileInputs.cache
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\net10.0\Vechicle_API.MvcApplicationPartsAssemblyInfo.cs
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\net10.0\Vechicle_API.MvcApplicationPartsAssemblyInfo.cache
+D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\net10.0\Vechicle_API.sourcelink.json
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\net10.0\rjimswa.dswa.cache.json
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 D:\Vechicle Project\Vechicle Solution\VechicleSolution\Vechicle_API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json

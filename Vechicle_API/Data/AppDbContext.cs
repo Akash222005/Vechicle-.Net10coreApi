@@ -9,7 +9,7 @@ public class AppDbContext : DbContext
        : base(options)
     {
     }
-    public DbSet<Vechicle> Vechicle { get; set; }
+    public DbSet<Vehicle> Vehicle { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
